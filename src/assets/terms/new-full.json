@@ -1,0 +1,112 @@
+{
+    "full": [
+        {
+            "term": "Abrazo",
+            "description": "The embrace in tango, the connection between leader and follower. It can be close (chest-to-chest) or open (with space between partners).",
+            "longer-description": "Abrazo defines the physical and emotional connection between partners in tango. A close embrace (apilado style) brings dancers chest-to-chest, creating intimacy, while an open embrace provides space and flexibility for more dynamic movements.",
+            "short-video": "https://www.example.com/short-abrazo-video",
+            "video": "https://www.example.com/abrazo-video",
+            "image": "https://www.example.com/abrazo-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Caminata",
+            "description": "The walk, the most fundamental movement in tango. It involves a smooth, grounded, and controlled step that forms the foundation of the dance.",
+            "longer-description": "Caminata is the foundation of Argentine tango. It requires dancers to move fluidly, transferring weight smoothly between steps while maintaining a strong connection with the floor. The elegance of tango often comes from mastering this walking technique.",
+            "short-video": "https://www.example.com/short-caminata-video",
+            "video": "https://www.example.com/caminata-video",
+            "image": "https://www.example.com/caminata-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Salida",
+            "description": "The start or exit step that marks the beginning of the dance. It is the initial sequence of steps to establish connection and movement.",
+            "longer-description": "Salida is often the first sequence of steps performed in tango, signaling the initiation of the dance. It helps partners establish their connection, rhythm, and balance before moving into more complex figures.",
+            "short-video": "https://www.example.com/short-salida-video",
+            "video": "https://www.example.com/salida-video",
+            "image": "https://www.example.com/salida-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Cruzada",
+            "description": "The cross, a movement where the follower crosses one foot in front of the other, often seen in the basic 8-count step.",
+            "longer-description": "Cruzada is one of the signature moves in Argentine tango. The follower crosses one leg in front of the other, typically in response to the leader's movement. It's most commonly seen during the 8-count basic, adding complexity to the sequence.",
+            "short-video": "https://www.example.com/short-cruzada-video",
+            "video": "https://www.example.com/cruzada-video",
+            "image": "https://www.example.com/cruzada-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Ocho",
+            "description": "Figure-eight step, where the follower pivots and steps either forward or backward, tracing a figure-eight on the floor.",
+            "longer-description": "Ochos are a staple of Argentine tango, where the follower performs a series of pivots and steps that form a figure-eight pattern. These can be done either forward or backward and are often accompanied by boleos or ganchos for added flair.",
+            "short-video": "https://www.example.com/short-ocho-video",
+            "video": "https://www.example.com/ocho-video",
+            "image": "https://www.example.com/ocho-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Giro",
+            "description": "The turn, a circular movement where the follower moves around the leader, often involving a combination of forward, side, and back steps.",
+            "longer-description": "Giro is a complex turning figure in tango where the follower moves around the leader in a circular pattern. It involves various step combinations, such as forward, side, and back steps, often combined with adornments like enrosques or molinetes.",
+            "short-video": "https://www.example.com/short-giro-video",
+            "video": "https://www.example.com/giro-video",
+            "image": "https://www.example.com/giro-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Molinete",
+            "description": "A circular walking step where the follower moves around the leader, typically used in a giro (turn).",
+            "longer-description": "Molinete is a continuous walking movement executed in a circular pattern around the leader. It's typically performed during turns (giro) and involves a combination of forward, back, and side steps, forming a beautiful, flowing movement.",
+            "short-video": "https://www.example.com/short-molinete-video",
+            "video": "https://www.example.com/molinete-video",
+            "image": "https://www.example.com/molinete-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Parada",
+            "description": "A stop or pause in the dance, where the leader halts the movement, often leading into decorative steps or adornos by the follower.",
+            "longer-description": "In tango, a parada is a dramatic pause or stop in the movement. It creates space for the follower to add adornos, such as embellishments with the foot, and serves as a moment to re-establish connection and anticipation between partners.",
+            "short-video": "https://www.example.com/short-parada-video",
+            "video": "https://www.example.com/parada-video",
+            "image": "https://www.example.com/parada-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Sacada",
+            "description": "A displacement where one dancer steps into the space occupied by the other dancer’s foot or leg, creating a dynamic shift in balance.",
+            "longer-description": "Sacada is an advanced move where the leader steps into the space previously occupied by the follower’s foot, displacing it. The movement creates dynamic interactions between partners and adds complexity to the dance, often during turns.",
+            "short-video": "https://www.example.com/short-sacada-video",
+            "video": "https://www.example.com/sacada-video",
+            "image": "https://www.example.com/sacada-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Boleo",
+            "description": "A flicking or swinging movement of the follower’s free leg, often occurring as a result of a pivot or sudden change in direction.",
+            "longer-description": "Boleo is a dramatic leg movement performed by the follower, often as a result of a pivot. It can be low (near the floor) or high (in the air), depending on the speed and intensity of the lead. Boleos add flair and expressiveness to tango.",
+            "short-video": "https://www.example.com/short-boleo-video",
+            "video": "https://www.example.com/boleo-video",
+            "image": "https://www.example.com/boleo-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Gancho",
+            "description": "A hooking movement where the follower’s leg hooks around the leader’s leg, creating a sharp, dynamic accent.",
+            "longer-description": "Gancho is a sharp, hooking movement where the follower’s leg wraps around the leader’s leg. It often happens after a sacada or turn, adding a dramatic, sudden accent to the dance. Ganchos are eye-catching and can be done either quickly or with sustained energy.",
+            "short-video": "https://www.example.com/short-gancho-video",
+            "video": "https://www.example.com/gancho-video",
+            "image": "https://www.example.com/gancho-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Volcada",
+            "description": "An off-axis movement where the follower leans forward into the leader’s embrace, creating a dramatic suspended effect.",
+            "longer-description": "Volcada is an off-axis movement where the follower leans forward into the leader’s embrace while pivoting. The leader supports the follower's weight, creating a feeling of suspension and adding a dramatic, sweeping effect to the dance.",
+            "short-video": "https://www.example.com/short-volcada-video",
+            "video": "https://www.example.com/volcada-video",
+            "image": "https://www.example.com/volcada-image",
+            "sub-object": {}
+        }
+    ]
+}

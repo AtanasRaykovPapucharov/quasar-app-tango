@@ -1,0 +1,76 @@
+{
+    "full": [
+        {
+            "term": "Abrazo",
+            "description": "The embrace in tango, the connection between leader and follower. It can be close (chest-to-chest) or open (with space between partners).",
+            "longer-description": "The abrazo defines the intimacy and connection in tango. In a close embrace, the dancers' chests touch, creating a tight connection. In an open embrace, there is more space between partners, allowing for bigger movements and more freedom of expression.",
+            "short-video": "https://www.example.com/short-abrazo-video",
+            "video": "https://www.example.com/abrazo-video",
+            "image": "https://www.example.com/abrazo-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Caminata",
+            "description": "The walk, the most fundamental movement in tango. It involves a smooth, grounded, and controlled step that forms the foundation of the dance.",
+            "longer-description": "Caminata is the essence of Argentine tango. It requires dancers to move with grounded feet, transferring weight smoothly from one leg to the other. Mastery of the caminata is essential, as it represents both the elegance and the subtleness of tango's movement.",
+            "short-video": "https://www.example.com/short-caminata-video",
+            "video": "https://www.example.com/caminata-video",
+            "image": "https://www.example.com/caminata-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Salida",
+            "description": "The start or exit step that marks the beginning of the dance. It is the initial sequence of steps to establish connection and movement.",
+            "longer-description": "The salida, or exit, is one of the first sequences learned in Argentine tango. It helps dancers find their connection and balance, and sets the tone for the rest of the dance. The basic salida typically consists of four steps.",
+            "short-video": "https://www.example.com/short-salida-video",
+            "video": "https://www.example.com/salida-video",
+            "image": "https://www.example.com/salida-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Cruzada",
+            "description": "The cross, a movement where the follower crosses one foot in front of the other, often seen in the basic 8-count step.",
+            "longer-description": "Cruzada is an essential movement where the follower crosses one foot over the other, often in response to a lead from the leader. This movement adds complexity and elegance to the dance, and is a key component of many tango figures.",
+            "short-video": "https://www.example.com/short-cruzada-video",
+            "video": "https://www.example.com/cruzada-video",
+            "image": "https://www.example.com/cruzada-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Ocho",
+            "description": "Figure-eight step, where the follower pivots and steps either forward or backward, tracing a figure-eight on the floor.",
+            "longer-description": "The ocho is a classic tango movement, where the follower executes a pivot and steps in either a forward or backward direction, creating a figure-eight pattern. Ochos are used to add flow and dynamic movement, often incorporating boleos and ganchos.",
+            "short-video": "https://www.example.com/short-ocho-video",
+            "video": "https://www.example.com/ocho-video",
+            "image": "https://www.example.com/ocho-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Giro",
+            "description": "The turn, a circular movement where the follower moves around the leader, often involving a combination of forward, side, and back steps.",
+            "longer-description": "Giro is the essential turning movement in Argentine tango, allowing the follower to move in a circle around the leader. It can be combined with molinete and other steps to create complex, graceful rotations.",
+            "short-video": "https://www.example.com/short-giro-video",
+            "video": "https://www.example.com/giro-video",
+            "image": "https://www.example.com/giro-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Sacada",
+            "description": "A displacement where one dancer steps into the space occupied by the other dancer’s foot or leg, creating a dynamic shift in balance.",
+            "longer-description": "Sacada is a dramatic move where the leader steps into the follower’s space, often causing the follower’s leg to be displaced or pivoted. This creates a visually impressive effect, adding dynamic energy to the dance.",
+            "short-video": "https://www.example.com/short-sacada-video",
+            "video": "https://www.example.com/sacada-video",
+            "image": "https://www.example.com/sacada-image",
+            "sub-object": {}
+        },
+        {
+            "term": "Boleo",
+            "description": "A flicking or swinging movement of the follower’s free leg, often occurring as a result of a pivot or sudden change in direction.",
+            "longer-description": "Boleo is an eye-catching tango move, where the follower's free leg swings or flicks as a result of the momentum from a pivot or sharp change in direction. It can be done low or high, depending on the style and energy of the dance.",
+            "short-video": "https://www.example.com/short-boleo-video",
+            "video": "https://www.example.com/boleo-video",
+            "image": "https://www.example.com/boleo-image",
+            "sub-object": {}
+        }
+    ]
+}

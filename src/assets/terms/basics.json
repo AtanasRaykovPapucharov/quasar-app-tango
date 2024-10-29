@@ -1,0 +1,132 @@
+{
+  "tango_terms": [
+    {
+      "term": "Abrazo (The Embrace)",
+      "description": {
+        "what_it_is": "The abrazo (embrace) is the physical connection between the leader and the follower. It can be a close embrace, where the dancers are in full chest-to-chest contact, or an open embrace, where the space between partners allows more flexibility.",
+        "importance": "This is the foundation of communication in tango. Tango is an improvised dance, and the leader uses subtle shifts in weight, body position, and pressure to guide the follower. Without a clear and comfortable embrace, it’s impossible for the two dancers to communicate effectively.",
+        "key_elements": [
+          "Close Embrace: Often used for slower, more intimate dances.",
+          "Open Embrace: Allows more room for large movements, often used for faster, more dynamic dances."
+        ],
+        "roles": {
+          "Leader": "Provides stability and initiates movement.",
+          "Follower": "Feels and responds to the leader’s intention through the embrace."
+        }
+      },
+      "video": "emd2WDidlbc"
+    },
+    {
+      "term": "Caminata (The Walk)",
+      "description": {
+        "what_it_is": "Caminata refers to the tango walk, which is the most basic and fundamental movement in tango. It involves walking with intention, balance, and connection to the partner.",
+        "importance": "Argentine tango is built on the walk. It’s often said that if you can master the walk, you can dance tango. The walk establishes the rhythm, the flow, and the connection between the partners.",
+        "key_elements": [
+          "Grounding: Dancers walk with a grounded, stable step, pressing into the floor.",
+          "Posture: Upright posture, with the chest leading and hips following, creating a natural flow of movement.",
+          "Timing: The walk is often synchronized with the beat of the music."
+        ],
+        "roles": {
+          "Leader": "Guides the direction and pace of the walk.",
+          "Follower": "Mirrors the leader’s movement, focusing on precision and balance."
+        }
+      },
+      "video": "SEt8wHQjWZk"
+    },
+    {
+      "term": "Salida (The Start)",
+      "description": {
+        "what_it_is": "Salida means 'the exit' but in tango, it refers to the starting steps that mark the beginning of the dance.",
+        "importance": "The salida establishes the initial connection and flow between partners. It helps set the tone and the musicality of the dance.",
+        "key_elements": [
+          "Basic Salida: In its simplest form, this involves a sequence of 5 or 8 steps that allow the dancers to align with each other.",
+          "Crossing (Cruzada): In some cases, the follower crosses their foot in front during the salida."
+        ],
+        "roles": {
+          "Leader": "Decides when and how to initiate the salida.",
+          "Follower": "Responds to the leader's movements, ensuring smooth transitions."
+        }
+      },
+      "video": "ty77oMI-kIY"
+    },
+    {
+      "term": "Cruzada (The Cross)",
+      "description": {
+        "what_it_is": "The cruzada (cross) is one of the most recognizable movements in Argentine Tango. During the cruzada, the follower crosses one foot over the other in front of their body while walking.",
+        "importance": "It is a signature element of the dance that often appears in the basic step sequences and is a visual representation of the coordination between the leader and the follower.",
+        "key_elements": [
+          "Timing: It usually happens during a pause or transition in the walk.",
+          "Crossing Action: The follower must cross the feet elegantly and maintain balance."
+        ],
+        "roles": {
+          "Leader": "Signals the moment for the cruzada.",
+          "Follower": "Crosses gracefully, making sure to keep weight and balance in sync."
+        }
+      },
+      "video": "wvewX55VADs"
+    },
+    {
+      "term": "Ocho (The Figure Eight)",
+      "description": {
+        "what_it_is": "The ocho is a common tango figure where the follower traces a figure-eight pattern on the floor with their feet.",
+        "importance": "Ochios allow for elegant, flowing movement and often form the transition between larger figures or the centerpiece of slower musical sections.",
+        "key_elements": [
+          "Forward Ocho: The follower steps forward, pivots, and steps forward again.",
+          "Back Ocho: The follower steps backward, pivots, and steps back again.",
+          "Pivots: The follower pivots on the ball of the foot while maintaining their axis."
+        ],
+        "roles": {
+          "Leader": "Guides the follower through the ochos.",
+          "Follower": "Performs the pivots and steps while maintaining elegance."
+        }
+      },
+      "video": [
+        {
+          "src": "y_87AEw7sXs",
+          "name": "Front Ocho"
+        },
+        {
+          "src": "EVcn8N-YxtI",
+          "name": "Back Ocho"
+        },
+        {
+          "src": "uE6_kwnfDCQ",
+          "name": "Ocho Cortado"
+        }
+      ]
+    },
+    {
+      "term": "Giro (The Turn)",
+      "description": {
+        "what_it_is": "The giro (turn) is a circular movement where the follower moves around the leader in a circular pattern.",
+        "importance": "The giro is essential for navigating turns and directional changes in tango.",
+        "key_elements": [
+          "Circular Movement: The follower walks around the leader while maintaining connection.",
+          "Balance: Both partners must remain balanced.",
+          "Direction Changes: The giro often leads into other figures such as sacadas."
+        ],
+        "roles": {
+          "Leader": "Stays grounded and pivots to allow the follower to move around.",
+          "Follower": "Moves with smooth steps around the leader."
+        }
+      },
+      "video": "bnkO0slLSyw"
+    },
+    {
+      "term": "Parada (The Stop)",
+      "description": {
+        "what_it_is": "The parada is a pause or stop in the dance where the leader stops the movement.",
+        "importance": "Pausing at key moments allows dancers to add expressive moments of stillness and break the flow of movement.",
+        "key_elements": [
+          "Leader’s Foot: Often, the leader places their foot in front of the follower, signaling the stop.",
+          "Follower’s Position: The follower pauses with grace, often using this moment to perform adornments."
+        ],
+        "roles": {
+          "Leader": "Signals the parada by guiding the follower to a stop.",
+          "Follower": "Stops the movement while maintaining balance."
+        }
+      },
+      "video": "FyuvHEA3i74"
+    }
+  ]
+}
