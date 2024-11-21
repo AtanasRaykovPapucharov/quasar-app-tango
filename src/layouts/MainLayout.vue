@@ -4,9 +4,9 @@ import { ref, watch } from "vue";
 import EssentialLink from "components/EssentialLink.vue";
 import tangoTerms from "src/assets/terms/tango-terms.json";
 import locationImg from "src/assets/images/location.png";
-// import basicsList from "src/assets/terms/basics.json";
-// import intermediateList from "src/assets/terms/intermediate.json";
-// import advancedList from "src/assets/terms/advanced.json";
+import basicsList from "src/assets/terms/basics.json";
+import advancedList from "src/assets/terms/advanced.json";
+import intermediateList from "src/assets/terms/intermediate.json";
 
 defineOptions({
   name: "MainLayout",
@@ -102,15 +102,11 @@ function openInfo() {
         </div>
       </div>
       <q-list dense style="margin-top: 2px">
-        <!-- <q-item-label
-          header
-          overline
-          :class="`${!$q.dark.isActive ? 'bg-grey-3' : 'bg-grey-7'}`"
-        >
-          Tango Basic
-        </q-item-label> -->
+        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
+          Basics
+        </q-item-label>
         <EssentialLink
-          v-for="link in tangoTerms.tango_terms.sort((a, b) =>
+          v-for="link in basicsList.tango_terms.sort((a, b) =>
             a.term.localeCompare(b.term)
           )"
           :key="link.term"
@@ -119,59 +115,35 @@ function openInfo() {
         />
       </q-list>
 
-      <!-- <q-list dense style="margin-top: 2px">
-        <q-item-label
-          header
-          overline
-          :class="`${!$q.dark.isActive ? 'bg-grey-3' : 'bg-grey-7'}`"
-        >
-          Tango Basic
+      <q-list dense>
+        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
+          Intermediate
         </q-item-label>
-        <hr />
 
         <EssentialLink
-          v-for="link in basicsList.tango_terms"
-          :key="link.title"
+          v-for="link in intermediateList.tango_terms.sort((a, b) =>
+            a.term.localeCompare(b.term)
+          )"
+          :key="link.term"
           v-bind="link"
           :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
         />
-      </q-list> -->
+      </q-list>
 
-      <!-- <q-list dense>
-        <q-item-label
-          header
-          overline
-          :class="`${!$q.dark.isActive ? 'bg-grey-3' : 'bg-grey-7'}`"
-        >
-          Tango Intermediate
+      <q-list dense style="margin-top: 4px">
+        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
+          Advanced
         </q-item-label>
-        <hr />
 
         <EssentialLink
-          v-for="link in intermediateList.tango_terms"
-          :key="link.title"
+          v-for="link in advancedList.tango_terms.sort((a, b) =>
+            a.term.localeCompare(b.term)
+          )"
+          :key="link.term"
           v-bind="link"
           :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
         />
-      </q-list> -->
-
-      <!-- <q-list dense style="margin-top: 4px">
-        <q-item-label
-          header
-          overline
-          :class="`${!$q.dark.isActive ? 'bg-grey-3' : 'bg-grey-7'}`"
-        >
-          Tango Advanced
-        </q-item-label>
-        <hr />
-
-        <EssentialLink
-          v-for="link in advancedList.tango_terms"
-          :key="link.title"
-          v-bind="link"
-          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        />
-      </q-list> -->
+      </q-list>
     </q-drawer>
 
     <q-page-container>

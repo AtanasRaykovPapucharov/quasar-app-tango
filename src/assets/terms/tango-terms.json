@@ -1,6 +1,50 @@
 {
   "tango_terms": [
     {
+      "term": "Pasada (Passing Step)",
+      "description": {
+        "what_it_is": "A pasada is a movement in Argentine Tango where the follower steps or \"passes\" over the leader's foot, often transitioning from a pivot or another figure. It is a moment of elegance and precision, emphasizing connection and balance.",
+        "importance": "The pasada highlights the interplay between the leader and follower, showcasing trust and precision in their movements. It is often used as a transition within more complex sequences.",
+        "key_elements": [
+          "Preparation: The leader positions their foot to create the space for the pasada, often during or after a pivot by the follower.",
+          "Follower's Step: The follower steps over the leader's foot with a controlled, deliberate motion.",
+          "Timing: The pasada aligns with the rhythm and flow of the music, creating a dramatic or elegant pause.",
+          "Connection: Both partners maintain a strong embrace and frame to ensure the movement is smooth and synchronized."
+        ],
+        "roles": {
+          "Leader": "Creates the opportunity for the pasada by positioning their foot and guiding the follower into the movement. Maintains a steady frame and balance, ensuring the follower feels supported.",
+          "Follower": "Steps over the leader's foot with precision and balance, often adding a flourish or embellishment to enhance the visual effect. Maintains a clear axis and a smooth transfer of weight."
+        }
+      },
+      "video": [
+        {
+          "src": "lCyeut1Mel8",
+          "name": "What are Pasadas?"
+        },
+        {
+          "src": "RVZCbGx3GwU",
+          "name": "Tango 100"
+        }
+      ],
+      "more": {
+        "title": "Applications of the Pasada",
+        "lines": [
+          {
+            "name": "After a Pivot",
+            "descr": "Commonly follows a pivot, allowing the follower to step over the leader’s foot as part of a fluid transition."
+          },
+          {
+            "name": "In Ocho Cortado",
+            "descr": "A pasada may be used as part of the closing movement in this sequence."
+          },
+          {
+            "name": "In Complex Turns",
+            "descr": "The pasada adds an elegant pause or moment of emphasis within giros or other circular movements."
+          }
+        ]
+      }
+    },
+    {
       "term": "Cadena (Chain)",
       "description": {
         "what_it_is": "Cadena is a fast, circular sequence where both dancers move in a chain-like pattern, often involving pivots and quick steps.",
@@ -327,7 +371,7 @@
       "video": "FyuvHEA3i74"
     },
     {
-      "term": "Ocho (Figure eight ovement)",
+      "term": "Ocho (Figure eight movement)",
       "description": {
         "what_it_is": "The ocho is a common tango figure where the follower traces a figure-eight pattern on the floor with their feet.",
         "importance": "Ochios allow for elegant, flowing movement and often form the transition between larger figures or the centerpiece of slower musical sections.",
@@ -558,7 +602,7 @@
           "Follower": "Maintains balance and follows the leader’s guidance to create the dramatic, angular pose."
         }
       },
-      "video": ""
+      "video": "kC-bwlG-UdI"
     },
     {
       "term": "Rebote (Bounce or rebound)",
