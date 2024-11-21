@@ -1,6 +1,6 @@
 <script setup>
 import { useQuasar } from "quasar";
-import { ref } from "vue";
+import { ref, onMounted, watch } from "vue";
 
 const props = defineProps({
   cardObject: {
@@ -8,12 +8,35 @@ const props = defineProps({
     required: true,
   },
 });
+
 defineOptions({
   name: "IndexPage",
 });
 
 const $q = useQuasar();
-const slide = ref(props?.cardObject?.video[0]?.name);
+const slide = ref(null);
+
+const setInitialSlide = () => {
+  if (Array.isArray(props.cardObject.video)) {
+    slide.value = props.cardObject.video[0]?.name || null;
+  }
+};
+
+// Watch for changes in cardObject.video
+watch(
+  () => props.cardObject.video,
+  (newVal) => {
+    if (Array.isArray(newVal)) {
+      setInitialSlide();
+    }
+  },
+  { immediate: true } // Ensure it runs initially as well
+);
+
+// Set slide value on component mount
+onMounted(() => {
+  setInitialSlide();
+});
 </script>
 <template>
   <q-page class="flex flex-center bg-image">
@@ -44,6 +67,7 @@ const slide = ref(props?.cardObject?.video[0]?.name);
               >
                 <q-video
                   class="absolute-full"
+                  loading="lazy"
                   :src="`https://www.youtube.com/embed/${vid.src}?rel=0`"
                   style="width: 350px; height: 200px"
                 />
@@ -91,7 +115,7 @@ const slide = ref(props?.cardObject?.video[0]?.name);
             :key="i"
             class="q-pl-xs"
           >
-            {{ el }}
+            <strong>{{ el.split(":")[0] }}:</strong> {{ el.split(":")[1] }}
           </p>
           <div
             :class="`tag label tag ${
@@ -101,11 +125,11 @@ const slide = ref(props?.cardObject?.video[0]?.name);
             <q-icon name="supervisor_account" /> Roles
           </div>
           <p class="q-pl-xs">
-            <span style="font-weight: 500">Leader: </span
+            <span><strong>Leader: </strong></span
             >{{ cardObject.description.roles["Leader"] }}
           </p>
           <p class="q-pl-xs">
-            <span style="font-weight: 500">Follower: </span
+            <span><strong>Follower: </strong></span
             >{{ cardObject.description.roles["Follower"] }}
           </p>
           <hr />

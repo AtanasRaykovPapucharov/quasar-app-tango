@@ -1,17 +1,17 @@
-import basicsList from "src/assets/terms/basics.json";
-import advancedList from "src/assets/terms/advanced.json";
+// import basicsList from "src/assets/terms/basics.json";
+// import intermediateList from "src/assets/terms/intermediate.json";
+// import advancedList from "src/assets/terms/advanced.json";
+import tangoTerms from "src/assets/terms/tango-terms.json";
 
 const routes = [
   {
     path: "/",
     component: () => import("layouts/MainLayout.vue"),
-    children: [...basicsList.tango_terms, ...advancedList.tango_terms].map(
-      (cardObject) => ({
-        path: `/${cardObject.term.split(" ")[0]}`,
-        component: () => import("pages/IndexPage.vue"),
-        props: { cardObject },
-      })
-    ),
+    children: tangoTerms.tango_terms.map((cardObject) => ({
+      path: `/${cardObject.term.split(" ")[0]}`,
+      component: () => import("pages/IndexPage.vue"),
+      props: { cardObject },
+    })),
     redirect: "/Abrazo",
   },
 

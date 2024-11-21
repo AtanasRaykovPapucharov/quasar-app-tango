@@ -1,12 +1,3 @@
-<template>
-  <q-item clickable tag="a" :href="'#/' + term.split(' ')[0]">
-    <q-item-section>
-      <q-item-label>{{ term }}</q-item-label>
-      <!-- <q-item-label caption>{{ props.description.what_it_is }}</q-item-label> -->
-    </q-item-section>
-  </q-item>
-</template>
-
 <script setup>
 defineOptions({
   name: "EssentialLink",
@@ -17,15 +8,20 @@ const props = defineProps({
     type: String,
     required: true,
   },
-
-  description: {
-    type: Object,
-    default: () => {},
-  },
-
-  video: {
-    type: String,
-    default: "",
-  },
 });
+
+// const [firstPart, secondPart] = props?.term.split(/\s*\(/);
+const sample = props?.term;
+const index = sample.indexOf("(");
+const firstPart = sample.slice(0, index - 1);
+const secondPart = sample.slice(index);
 </script>
+<template>
+  <q-item clickable tag="a" :href="'#/' + term.split(' ')[0]">
+    <q-item-section>
+      <q-item-label
+        ><strong>{{ firstPart }}</strong> {{ secondPart }}</q-item-label
+      >
+    </q-item-section>
+  </q-item>
+</template>
