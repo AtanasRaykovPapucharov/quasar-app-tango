@@ -1,24 +1,52 @@
 <script setup>
 import { useQuasar } from "quasar";
-import { ref, watch } from "vue";
+import { ref, watch, computed } from "vue";
+import { useRouter } from "vue-router";
+import { useI18n } from "vue-i18n";
 import EssentialLink from "components/EssentialLink.vue";
-import tangoTerms from "src/assets/terms/tango-terms.json";
+// import tangoTerms from "src/assets/terms/tango-terms.json";
+// import tangoTermsBg from "src/assets/terms/tango-terms-bg.json";
 import locationImg from "src/assets/images/location.png";
 import basicsList from "src/assets/terms/basics.json";
+import basicsListBg from "src/assets/terms/basics-bg.json";
 import advancedList from "src/assets/terms/advanced.json";
+import advancedListBg from "src/assets/terms/advanced-bg.json";
 import intermediateList from "src/assets/terms/intermediate.json";
+import intermediateListBg from "src/assets/terms/intermediate-bg.json";
 
 defineOptions({
   name: "MainLayout",
 });
 
 const $q = useQuasar();
+const $router = useRouter();
+const { locale } = useI18n();
 const leftDrawerOpen = ref(true);
 const infoOpened = ref(false);
 const isDark = ref($q.dark.isActive);
+const isBg = ref(false);
+const basicTerms = computed(() =>
+  !isBg.value ? basicsList.tango_terms : basicsListBg.tango_terms
+);
+const intermediateTerms = computed(() =>
+  !isBg.value ? intermediateList.tango_terms : intermediateListBg.tango_terms
+);
+const advancedTerms = computed(() =>
+  !isBg.value ? advancedList.tango_terms : advancedListBg.tango_terms
+);
 
 watch(isDark, () => {
   $q.dark.toggle();
+});
+watch(isBg, (isBg) => {
+  locale.value = !isBg ? "en" : "bg";
+  let path = $router.currentRoute.value.path;
+  path = path.replace(/\/([^\/]+)\//, `/${locale.value}/`);
+  $router.push(path).catch((err) => {
+    if (err.name !== "NavigationDuplicated") {
+      console.error(err);
+    }
+  });
 });
 
 function toggleLeftDrawer() {
@@ -44,17 +72,19 @@ function openInfo() {
         />
 
         <q-toolbar-title> Quasar Tango </q-toolbar-title>
-        <div class="q-mr-sm">
-          <q-toggle dense v-model="isDark" color="white" />
-        </div>
-        <!-- <q-btn
-          class="q-ml-md"
-          dense
+        <q-btn round dense size="md" @click="isBg = !isBg">{{
+          !isBg ? "BG" : "EN"
+        }}</q-btn>
+        <q-btn
           round
+          dense
+          size="md"
           color="black"
           icon="info"
+          class="q-mr-sm"
           @click="openInfo"
-        /> -->
+        />
+        <q-toggle dense v-model="isDark" color="white" />
         <!-- <iframe
           src="https://play.argentinetangoradio.com"
           style="width: 50px; height: 60px; margin-top: -10px"
@@ -101,16 +131,29 @@ function openInfo() {
           </div>
         </div>
       </div>
+      <!-- <q-list dense style="margin-top: 2px">
+        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
+          Basics
+        </q-item-label>
+        <EssentialLink
+          v-for="link in terms.sort((a, b) => a.term.localeCompare(b.term))"
+          v-bind="link"
+          :lang="locale"
+          :key="link.term"
+          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
+        />
+      </q-list> -->
       <q-list dense style="margin-top: 2px">
         <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
           Basics
         </q-item-label>
         <EssentialLink
-          v-for="link in basicsList.tango_terms.sort((a, b) =>
+          v-for="link in basicTerms.sort((a, b) =>
             a.term.localeCompare(b.term)
           )"
           :key="link.term"
           v-bind="link"
+          :lang="locale"
           :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
         />
       </q-list>
@@ -121,11 +164,12 @@ function openInfo() {
         </q-item-label>
 
         <EssentialLink
-          v-for="link in intermediateList.tango_terms.sort((a, b) =>
+          v-for="link in intermediateTerms.sort((a, b) =>
             a.term.localeCompare(b.term)
           )"
           :key="link.term"
           v-bind="link"
+          :lang="locale"
           :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
         />
       </q-list>
@@ -136,10 +180,11 @@ function openInfo() {
         </q-item-label>
 
         <EssentialLink
-          v-for="link in advancedList.tango_terms.sort((a, b) =>
+          v-for="link in advancedTerms.sort((a, b) =>
             a.term.localeCompare(b.term)
           )"
           :key="link.term"
+          :lang="locale"
           v-bind="link"
           :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
         />
@@ -162,17 +207,34 @@ function openInfo() {
           <q-item-section>
             <q-item-label>
               <div class="q-mb-sm">
-                <q-icon name="school" size="sm" />
-                <q-icon name="nightlife" size="sm" class="q-ml-xs" />
-                <strong class="q-ml-sm" style="font-size: 16px"
-                  >Tango in Sofia</strong
+                <strong class="q-ml-sm float-right" style="font-size: 12px"
+                  >Quasar Tango v1.0.3</strong
                 >
               </div>
+            </q-item-label>
+          </q-item-section>
+        </q-item>
+        <hr style="margin: -10px 15px 0 15px" />
+        <q-item>
+          <q-item-section>
+            <q-item-label>
+              <div class="q-mb-sm">А Sofia tango fan project.</div>
               <q-img
                 :src="locationImg"
                 spinner-color="white"
                 :style="{ width: '260px' }"
               />
+            </q-item-label>
+          </q-item-section>
+        </q-item>
+        <q-item tag="a" href="https://tangoinsofia.com/lessons.html">
+          <q-item-section>
+            <q-item-label>
+              <div class="q-mb-sm">
+                Find a place to practice
+                <strong style="font-size: 14px">Tango in Sofia </strong>
+                <q-icon name="nightlife" size="xs" />
+              </div>
             </q-item-label>
           </q-item-section>
         </q-item>

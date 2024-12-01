@@ -1,6 +1,0 @@
-"Arrastre", "Rebote", "Quebrada", "Calesita",
-"Sacada", "Boleo", "Gancho", "Volcada", "Colgada",
-"Molinete", "Enrosque", "Barrida", "Adorno", "Abrazo",
-"Caminata", "Salida", "Cruzada", "Ocho", "Sanguchito",
-"Giro", "Media Luna", "Parada"
-

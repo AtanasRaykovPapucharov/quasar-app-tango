@@ -8,6 +8,10 @@ const props = defineProps({
     type: String,
     required: true,
   },
+  lang: {
+    type: String,
+    required: true,
+  },
 });
 
 // const [firstPart, secondPart] = props?.term.split(/\s*\(/);
@@ -17,7 +21,7 @@ const firstPart = sample.slice(0, index - 1);
 const secondPart = sample.slice(index);
 </script>
 <template>
-  <q-item clickable tag="a" :href="'#/' + term.split(' ')[0]">
+  <q-item clickable tag="a" :href="`#/${lang}/${term.split(' ')[0]}`">
     <q-item-section>
       <q-item-label
         ><strong>{{ firstPart }}</strong> {{ secondPart }}</q-item-label

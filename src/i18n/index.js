@@ -1,5 +1,7 @@
-import enUS from './en-US'
+import enUS from "./en-US";
+import bgBG from "./bg-BG";
 
 export default {
-  'en-US': enUS
-}
+  en: enUS.tango_terms,
+  bg: bgBG.tango_terms,
+};

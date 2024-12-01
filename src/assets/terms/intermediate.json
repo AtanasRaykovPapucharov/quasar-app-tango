@@ -144,7 +144,16 @@
           "Follower": "Maintains balance and follows the leader’s guidance to create the dramatic, angular pose."
         }
       },
-      "video": "kC-bwlG-UdI"
+      "video": [
+        {
+          "src": "gnZlXI-YS3w",
+          "name": "Quebrada"
+        },
+        {
+          "src": "qRN-iIHUbGc",
+          "name": "Lesson Demo"
+        }
+      ]
     },
     {
       "term": "Cadencia (Cadence)",
