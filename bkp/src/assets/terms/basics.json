@@ -1,0 +1,198 @@
+{
+  "tango_terms": [
+    {
+      "term": "Abrazo (Embrace)",
+      "description": {
+        "what_it_is": "The abrazo (embrace) is the physical connection between the leader and the follower. It can be a close embrace, where the dancers are in full chest-to-chest contact, or an open embrace, where the space between partners allows more flexibility.",
+        "importance": "This is the foundation of communication in tango. Tango is an improvised dance, and the leader uses subtle shifts in weight, body position, and pressure to guide the follower. Without a clear and comfortable embrace, it’s impossible for the two dancers to communicate effectively.",
+        "key_elements": [
+          "Close Embrace: Often used for slower, more intimate dances.",
+          "Open Embrace: Allows more room for large movements, often used for faster, more dynamic dances."
+        ],
+        "roles": {
+          "Leader": "Provides stability and initiates movement.",
+          "Follower": "Feels and responds to the leader’s intention through the embrace."
+        }
+      },
+      "video": "emd2WDidlbc"
+    },
+    {
+      "term": "Cambio de Peso (Weight Change)",
+      "description": {
+        "what_it_is": "Cambio de peso refers to a deliberate shift of weight from one foot to the other. While it may sound basic, in advanced tango, it is used with precision to create rhythm, signal a new movement, or emphasize musical accents.",
+        "importance": "Cambio de peso is essential for communication between partners, allowing them to synchronize and prepare for complex movements. It can also add subtle dynamics to pauses and transitions.",
+        "key_elements": [
+          "Subtlety: The movement can be minimal and almost imperceptible to the audience, but it’s clear within the connection.",
+          "Timing: The weight change aligns with the music, often accentuating beats or pauses.",
+          "Preparation: It sets up the next step, ensuring both dancers are aligned and ready."
+        ],
+        "roles": {
+          "Leader": "Signals the weight change through subtle shifts in posture and frame.",
+          "Follower": "Responds to the leader’s guidance, ensuring synchronization."
+        }
+      },
+      "video": "OH_s0SShOg8"
+    },
+    {
+      "term": "Caminata (Walking)",
+      "description": {
+        "what_it_is": "Caminata refers to the tango walk, which is the most basic and fundamental movement in tango. It involves walking with intention, balance, and connection to the partner.",
+        "importance": "Argentine tango is built on the walk. It’s often said that if you can master the walk, you can dance tango. The walk establishes the rhythm, the flow, and the connection between the partners.",
+        "key_elements": [
+          "Grounding: Dancers walk with a grounded, stable step, pressing into the floor.",
+          "Posture: Upright posture, with the chest leading and hips following, creating a natural flow of movement.",
+          "Timing: The walk is often synchronized with the beat of the music."
+        ],
+        "roles": {
+          "Leader": "Guides the direction and pace of the walk.",
+          "Follower": "Mirrors the leader’s movement, focusing on precision and balance."
+        }
+      },
+      "video": [
+        {
+          "src": "SEt8wHQjWZk",
+          "name": "Parallel & Cross System"
+        },
+        {
+          "src": "wvewX55VADs",
+          "name": "8-Step Basic"
+        },
+        {
+          "src": "jqrLD8zs7R4",
+          "name": "With Music"
+        }
+      ]
+    },
+    {
+      "term": "Parada (Stop)",
+      "description": {
+        "what_it_is": "The parada is a pause or stop in the dance where the leader stops the movement.",
+        "importance": "Pausing at key moments allows dancers to add expressive moments of stillness and break the flow of movement.",
+        "key_elements": [
+          "Leader’s Foot: Often, the leader places their foot in front of the follower, signaling the stop.",
+          "Follower’s Position: The follower pauses with grace, often using this moment to perform adornments."
+        ],
+        "roles": {
+          "Leader": "Signals the parada by guiding the follower to a stop.",
+          "Follower": "Stops the movement while maintaining balance."
+        }
+      },
+      "video": "FyuvHEA3i74"
+    },
+    {
+      "term": "Pivote (Pivot)",
+      "description": {
+        "what_it_is": "Pivote refers to a rotational movement where one foot remains firmly planted on the floor as the body turns around it. It is foundational in Argentine Tango and used in countless figures, such as ochos, giros, and boleos, emphasizing circularity and elegance.",
+        "importance": "The pivote is a critical element that allows dancers to change direction smoothly, create rotational dynamics, and execute advanced movements with fluidity and precision.",
+        "key_elements": [
+          "Planted Foot: The dancer's weight remains on one foot, which serves as the axis of rotation.",
+          "Upper Body Initiation: The rotation starts with the chest and shoulders, leading the hips and legs.",
+          "Free Leg Action: The non-weighted leg follows the rotation, often adding embellishments for visual effect.",
+          "Alignment and Balance: Maintaining a strong axis is crucial to execute pivotes cleanly and with control.",
+          "Coordination: The movement must synchronize with the partner's lead or follow."
+        ],
+        "roles": {
+          "Leader": "Guides the follower’s rotation by indicating the direction and timing through the embrace and torso. Often uses pivotes themselves in sequences such as giros or planeos.",
+          "Follower": "Executes the pivote by responding to the leader’s torso rotation while maintaining balance and alignment. Enhances the movement with embellishments, such as circular leg sweeps."
+        }
+      },
+      "video": [
+        {
+          "src": "E50d5qFvzOI",
+          "name": "How to Lead & Follow"
+        },
+        {
+          "src": "LcadAJo9m90",
+          "name": "Advanced"
+        }
+      ],
+      "more": {
+        "title": "Applications of the Pivote",
+        "lines": [
+          {
+            "name": "Ochos",
+            "descr": "The follower alternates pivotes to create forward or backward figure-eight patterns."
+          },
+          {
+            "name": "Giros",
+            "descr": "The follower pivots continuously around the leader in a circular sequence."
+          },
+          {
+            "name": "Boleos",
+            "descr": "The follower uses a pivote to generate momentum for dramatic leg flicks or sweeps."
+          },
+          {
+            "name": "Planeos",
+            "descr": "Both dancers incorporate pivotes for sweeping, circular motions."
+          },
+          {
+            "name": "Molinetes",
+            "descr": "Pivotes are essential for the follower's transitions between steps in the turn."
+          }
+        ]
+      }
+    },
+    {
+      "term": "Cruzada (Cross)",
+      "description": {
+        "what_it_is": "The cruzada (cross) is one of the most recognizable movements in Argentine Tango. During the cruzada, the follower crosses one foot over the other in front of their body while walking.",
+        "importance": "It is a signature element of the dance that often appears in the basic step sequences and is a visual representation of the coordination between the leader and the follower.",
+        "key_elements": [
+          "Timing: It usually happens during a pause or transition in the walk.",
+          "Crossing Action: The follower must cross the feet elegantly and maintain balance."
+        ],
+        "roles": {
+          "Leader": "Signals the moment for the cruzada.",
+          "Follower": "Crosses gracefully, making sure to keep weight and balance in sync."
+        }
+      },
+      "video": "wvewX55VADs"
+    },
+    {
+      "term": "Ocho (Figure eight movement)",
+      "description": {
+        "what_it_is": "The ocho is a common tango figure where the follower traces a figure-eight pattern on the floor with their feet.",
+        "importance": "Ochios allow for elegant, flowing movement and often form the transition between larger figures or the centerpiece of slower musical sections.",
+        "key_elements": [
+          "Forward Ocho: The follower steps forward, pivots, and steps forward again.",
+          "Back Ocho: The follower steps backward, pivots, and steps back again.",
+          "Pivots: The follower pivots on the ball of the foot while maintaining their axis."
+        ],
+        "roles": {
+          "Leader": "Guides the follower through the ochos.",
+          "Follower": "Performs the pivots and steps while maintaining elegance."
+        }
+      },
+      "video": [
+        {
+          "src": "y_87AEw7sXs",
+          "name": "Front Ocho"
+        },
+        {
+          "src": "EVcn8N-YxtI",
+          "name": "Back Ocho"
+        },
+        {
+          "src": "uE6_kwnfDCQ",
+          "name": "Ocho Cortado"
+        }
+      ]
+    },
+    {
+      "term": "Salida (Exit, starting the dance)",
+      "description": {
+        "what_it_is": "Salida means 'the exit' but in tango, it refers to the starting steps that mark the beginning of the dance.",
+        "importance": "The salida establishes the initial connection and flow between partners. It helps set the tone and the musicality of the dance.",
+        "key_elements": [
+          "Basic Salida: In its simplest form, this involves a sequence of 5 or 8 steps that allow the dancers to align with each other.",
+          "Crossing (Cruzada): In some cases, the follower crosses their foot in front during the salida."
+        ],
+        "roles": {
+          "Leader": "Decides when and how to initiate the salida.",
+          "Follower": "Responds to the leader's movements, ensuring smooth transitions."
+        }
+      },
+      "video": "ty77oMI-kIY"
+    }
+  ]
+}

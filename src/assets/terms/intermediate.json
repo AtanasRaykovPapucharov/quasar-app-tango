@@ -1,50 +1,6 @@
 {
   "tango_terms": [
     {
-      "term": "Pasada (Passing Step)",
-      "description": {
-        "what_it_is": "A pasada is a movement in Argentine Tango where the follower steps or \"passes\" over the leader's foot, often transitioning from a pivot or another figure. It is a moment of elegance and precision, emphasizing connection and balance.",
-        "importance": "The pasada highlights the interplay between the leader and follower, showcasing trust and precision in their movements. It is often used as a transition within more complex sequences.",
-        "key_elements": [
-          "Preparation: The leader positions their foot to create the space for the pasada, often during or after a pivot by the follower.",
-          "Follower's Step: The follower steps over the leader's foot with a controlled, deliberate motion.",
-          "Timing: The pasada aligns with the rhythm and flow of the music, creating a dramatic or elegant pause.",
-          "Connection: Both partners maintain a strong embrace and frame to ensure the movement is smooth and synchronized."
-        ],
-        "roles": {
-          "Leader": "Creates the opportunity for the pasada by positioning their foot and guiding the follower into the movement. Maintains a steady frame and balance, ensuring the follower feels supported.",
-          "Follower": "Steps over the leader's foot with precision and balance, often adding a flourish or embellishment to enhance the visual effect. Maintains a clear axis and a smooth transfer of weight."
-        }
-      },
-      "video": [
-        {
-          "src": "lCyeut1Mel8",
-          "name": "What are Pasadas?"
-        },
-        {
-          "src": "RVZCbGx3GwU",
-          "name": "Tango 100"
-        }
-      ],
-      "more": {
-        "title": "Applications of the Pasada",
-        "lines": [
-          {
-            "name": "After a Pivot",
-            "descr": "Commonly follows a pivot, allowing the follower to step over the leader’s foot as part of a fluid transition."
-          },
-          {
-            "name": "In Ocho Cortado",
-            "descr": "A pasada may be used as part of the closing movement in this sequence."
-          },
-          {
-            "name": "In Complex Turns",
-            "descr": "The pasada adds an elegant pause or moment of emphasis within giros or other circular movements."
-          }
-        ]
-      }
-    },
-    {
       "term": "Media Luna (Half-moon turn)",
       "description": {
         "what_it_is": "The media luna (half moon) is a semi-circular movement where the follower steps around the leader in an arc, often resembling half of a giro (turn). It is typically used as a way to shift direction and add circularity to the dance.",
@@ -96,23 +52,6 @@
       "video": "OCFJYlFqj94"
     },
     {
-      "term": "Rebote (Bounce or rebound)",
-      "description": {
-        "what_it_is": "Rebote means \"rebound\" and is a movement where both dancers create a bouncing effect by briefly shifting their weight in one direction and then immediately reversing. It’s a quick, rhythmic movement that can add playfulness or punctuate musical accents.",
-        "importance": "Rebotes add energy and rhythm to the dance. They allow dancers to play with timing and musicality and are often used as transitions to other movements or to punctuate musical accents.",
-        "key_elements": [
-          "Weight Shifts: Dancers shift weight in one direction, pause slightly, and then return.",
-          "Connection: A strong embrace and coordination are required to execute a rebote smoothly.",
-          "Speed & Timing: Rebotes are often performed quickly, matching rhythmic beats or syncopated patterns in the music."
-        ],
-        "roles": {
-          "Leader": "Initiates the rebote by guiding a quick weight shift and reversal.",
-          "Follower": "Mirrors the leader’s weight shift, staying grounded and balanced during the movement."
-        }
-      },
-      "video": "RNWAD-cVO0o"
-    },
-    {
       "term": "Boleo (Whip or flicking motion of the leg)",
       "description": {
         "what_it_is": "A boleo is a sweeping or flicking movement of the follower’s free leg, usually occurring as a result of a sudden pivot.",
@@ -128,32 +67,6 @@
         }
       },
       "video": "xOYbtIQ2tSA"
-    },
-    {
-      "term": "Quebrada (Break or dip)",
-      "description": {
-        "what_it_is": "A quebrada (break) is a dramatic pose or dip where the follower leans into the leader, creating an angular or “broken” shape in their bodies. This movement often has a theatrical quality and is used to punctuate moments in the music.",
-        "importance": "Quebradas add dramatic flair and are visually striking, emphasizing the connection and trust between partners. They create moments of stillness and tension, allowing the dancers to play with musical pauses.",
-        "key_elements": [
-          "Pose: The follower leans or dips, creating a “broken” angle in their posture, while the leader supports them.",
-          "Balance & Support: The leader provides a stable base and support, while the follower maintains core strength to stay balanced.",
-          "Timing: Often executed during musical pauses or breaks to enhance dramatic effect."
-        ],
-        "roles": {
-          "Leader": "Supports the follower, providing stability and guiding the pose.",
-          "Follower": "Maintains balance and follows the leader’s guidance to create the dramatic, angular pose."
-        }
-      },
-      "video": [
-        {
-          "src": "gnZlXI-YS3w",
-          "name": "Quebrada"
-        },
-        {
-          "src": "qRN-iIHUbGc",
-          "name": "Lesson Demo"
-        }
-      ]
     },
     {
       "term": "Cadencia (Cadence)",

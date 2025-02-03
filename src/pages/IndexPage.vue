@@ -1,5 +1,5 @@
 <script setup>
-import { useQuasar } from "quasar";
+import { useQuasar, LocalStorage } from "quasar";
 import { ref, onMounted, watch } from "vue";
 
 const props = defineProps({
@@ -41,6 +41,7 @@ onMounted(() => {
 <template>
   <q-page class="flex flex-center bg-image">
     <div class="q-pa-md">
+      <!-- <pre>{{ LocalStorage.isEmpty() }}</pre> -->
       <q-card
         class="my-card"
         :style="{

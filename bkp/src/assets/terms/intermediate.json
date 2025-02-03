@@ -1,0 +1,253 @@
+{
+  "tango_terms": [
+    {
+      "term": "Pasada (Passing Step)",
+      "description": {
+        "what_it_is": "A pasada is a movement in Argentine Tango where the follower steps or \"passes\" over the leader's foot, often transitioning from a pivot or another figure. It is a moment of elegance and precision, emphasizing connection and balance.",
+        "importance": "The pasada highlights the interplay between the leader and follower, showcasing trust and precision in their movements. It is often used as a transition within more complex sequences.",
+        "key_elements": [
+          "Preparation: The leader positions their foot to create the space for the pasada, often during or after a pivot by the follower.",
+          "Follower's Step: The follower steps over the leader's foot with a controlled, deliberate motion.",
+          "Timing: The pasada aligns with the rhythm and flow of the music, creating a dramatic or elegant pause.",
+          "Connection: Both partners maintain a strong embrace and frame to ensure the movement is smooth and synchronized."
+        ],
+        "roles": {
+          "Leader": "Creates the opportunity for the pasada by positioning their foot and guiding the follower into the movement. Maintains a steady frame and balance, ensuring the follower feels supported.",
+          "Follower": "Steps over the leader's foot with precision and balance, often adding a flourish or embellishment to enhance the visual effect. Maintains a clear axis and a smooth transfer of weight."
+        }
+      },
+      "video": [
+        {
+          "src": "lCyeut1Mel8",
+          "name": "What are Pasadas?"
+        },
+        {
+          "src": "RVZCbGx3GwU",
+          "name": "Tango 100"
+        }
+      ],
+      "more": {
+        "title": "Applications of the Pasada",
+        "lines": [
+          {
+            "name": "After a Pivot",
+            "descr": "Commonly follows a pivot, allowing the follower to step over the leader’s foot as part of a fluid transition."
+          },
+          {
+            "name": "In Ocho Cortado",
+            "descr": "A pasada may be used as part of the closing movement in this sequence."
+          },
+          {
+            "name": "In Complex Turns",
+            "descr": "The pasada adds an elegant pause or moment of emphasis within giros or other circular movements."
+          }
+        ]
+      }
+    },
+    {
+      "term": "Media Luna (Half-moon turn)",
+      "description": {
+        "what_it_is": "The media luna (half moon) is a semi-circular movement where the follower steps around the leader in an arc, often resembling half of a giro (turn). It is typically used as a way to shift direction and add circularity to the dance.",
+        "importance": "Media luna movements create fluid, circular transitions, allowing the couple to change direction gracefully. They also enhance the visual flow of the dance and can be adapted to suit both slow and fast music.",
+        "key_elements": [
+          "Circular Motion: The follower moves in a half-circle around the leader.",
+          "Step Pattern: Often involves a combination of forward and side steps to create the arc.",
+          "Smoothness: The embrace must remain stable, allowing the follower to move around the leader without breaking connection."
+        ],
+        "roles": {
+          "Leader": "Maintains a stable base and guides the follower through the half-moon arc.",
+          "Follower": "Steps in a semi-circle around the leader, maintaining connection and elegance throughout."
+        }
+      },
+      "video": "fppnCJuw5cY"
+    },
+    {
+      "term": "Lapiz (Pencil)",
+      "description": {
+        "what_it_is": "The lápiz (pencil) is a leader’s embellishment involving a smooth drawing motion of the foot on the floor, creating circular or linear patterns. It often accompanies turns or pauses, adding a decorative and artistic element to the leader’s movements.",
+        "importance": "Lápiz showcases the leader’s control and creativity, emphasizing the elegance of the dance. It adds flair to pauses or slower sections of music, complementing the follower’s movements.",
+        "key_elements": [
+          "Footwork Precision: The leader uses the toe or ball of the foot to trace shapes (usually circles) on the floor.",
+          "Grounding: The leader remains balanced and grounded, ensuring the movement is smooth and controlled.",
+          "Integration: Lápiz is often combined with giros, planeos, or other circular movements, adding visual artistry."
+        ],
+        "roles": {
+          "Leader": "Executes the lápiz while maintaining the connection and leading the follower’s movements.",
+          "Follower": "Continues their part of the figure, adapting to the leader’s creative embellishment."
+        }
+      },
+      "video": "4sC4hAOSajo"
+    },
+    {
+      "term": "Sanguchito (Sandwich)",
+      "description": {
+        "what_it_is": "The sanguchito (or \"sandwich\") is a playful figure where the leader \"sandwiches\" the follower’s foot between their own feet, creating a gentle hold or pause. After the “sandwich” is established, the follower often executes a pivot, and the leader releases the foot as the dance resumes.",
+        "importance": "Sanguchito provides a moment of close connection and playfulness. It creates a pause that allows both dancers to reconnect and adds a touch of humor and intimacy to the dance.",
+        "key_elements": [
+          "Foot Placement: The leader positions their feet on either side of the follower’s foot, creating a “sandwich” effect.",
+          "Pause & Connection: The sandwich often involves a pause, allowing the dancers to emphasize musical accents and regroup before continuing.",
+          "Exit: After the “sandwich,” the follower typically pivots, creating a smooth exit from the pause."
+        ],
+        "roles": {
+          "Leader": "Gently places their feet around the follower’s foot, creating the “sandwich,” and controls the timing of the movement’s exit.",
+          "Follower": "Allows their foot to be “sandwiched” and prepares to pivot out of the position when led by the leader."
+        }
+      },
+      "video": "OCFJYlFqj94"
+    },
+    {
+      "term": "Rebote (Bounce or rebound)",
+      "description": {
+        "what_it_is": "Rebote means \"rebound\" and is a movement where both dancers create a bouncing effect by briefly shifting their weight in one direction and then immediately reversing. It’s a quick, rhythmic movement that can add playfulness or punctuate musical accents.",
+        "importance": "Rebotes add energy and rhythm to the dance. They allow dancers to play with timing and musicality and are often used as transitions to other movements or to punctuate musical accents.",
+        "key_elements": [
+          "Weight Shifts: Dancers shift weight in one direction, pause slightly, and then return.",
+          "Connection: A strong embrace and coordination are required to execute a rebote smoothly.",
+          "Speed & Timing: Rebotes are often performed quickly, matching rhythmic beats or syncopated patterns in the music."
+        ],
+        "roles": {
+          "Leader": "Initiates the rebote by guiding a quick weight shift and reversal.",
+          "Follower": "Mirrors the leader’s weight shift, staying grounded and balanced during the movement."
+        }
+      },
+      "video": "RNWAD-cVO0o"
+    },
+    {
+      "term": "Boleo (Whip or flicking motion of the leg)",
+      "description": {
+        "what_it_is": "A boleo is a sweeping or flicking movement of the follower’s free leg, usually occurring as a result of a sudden pivot.",
+        "importance": "Boleos add flair and elegance to the dance, often punctuating musical accents with dramatic movement. High boleos (where the leg flicks up) are particularly eye-catching and require strong control.",
+        "key_elements": [
+          "Pivot: The boleo is generated by the follower’s pivot, which is initiated by the leader.",
+          "Free Leg: The free leg of the follower swings in a controlled manner, either low (close to the ground) or high (off the ground).",
+          "Timing: The boleo often happens in sync with strong accents in the music, adding drama."
+        ],
+        "roles": {
+          "Leader": "Initiates the pivot that causes the follower to execute the boleo.",
+          "Follower": "Controls the free leg’s movement, making sure it is graceful and in sync with the leader’s guidance."
+        }
+      },
+      "video": "xOYbtIQ2tSA"
+    },
+    {
+      "term": "Quebrada (Break or dip)",
+      "description": {
+        "what_it_is": "A quebrada (break) is a dramatic pose or dip where the follower leans into the leader, creating an angular or “broken” shape in their bodies. This movement often has a theatrical quality and is used to punctuate moments in the music.",
+        "importance": "Quebradas add dramatic flair and are visually striking, emphasizing the connection and trust between partners. They create moments of stillness and tension, allowing the dancers to play with musical pauses.",
+        "key_elements": [
+          "Pose: The follower leans or dips, creating a “broken” angle in their posture, while the leader supports them.",
+          "Balance & Support: The leader provides a stable base and support, while the follower maintains core strength to stay balanced.",
+          "Timing: Often executed during musical pauses or breaks to enhance dramatic effect."
+        ],
+        "roles": {
+          "Leader": "Supports the follower, providing stability and guiding the pose.",
+          "Follower": "Maintains balance and follows the leader’s guidance to create the dramatic, angular pose."
+        }
+      },
+      "video": [
+        {
+          "src": "gnZlXI-YS3w",
+          "name": "Quebrada"
+        },
+        {
+          "src": "qRN-iIHUbGc",
+          "name": "Lesson Demo"
+        }
+      ]
+    },
+    {
+      "term": "Cadencia (Cadence)",
+      "description": {
+        "what_it_is": "Cadencia is a rhythmic, swinging movement used to maintain or embellish the flow of the dance. It often involves gentle rocking or swaying motions, creating a dynamic response to the music's cadence.",
+        "importance": "Cadencia enhances musicality and adds fluidity to the dance. It’s a playful and expressive way to fill moments of the music without taking a step.",
+        "key_elements": [
+          "Rhythmic Swing: A back-and-forth or side-to-side motion, often initiated by the leader.",
+          "Musical Connection: Matches the mood and rhythm of the music, often reflecting syncopations or slower phrases.",
+          "Balance: Both partners must remain grounded and aligned for the motion to feel smooth."
+        ],
+        "roles": {
+          "Leader": "Creates the rocking or swinging motion, using their torso and frame.",
+          "Follower": "Mirrors the leader’s movement, maintaining the connection."
+        }
+      },
+      "video": "kEY4MF4rxcY"
+    },
+    {
+      "term": "Giro (Turn)",
+      "description": {
+        "what_it_is": "The giro (turn) is a circular movement where the follower moves around the leader in a circular pattern.",
+        "importance": "The giro is essential for navigating turns and directional changes in tango.",
+        "key_elements": [
+          "Circular Movement: The follower walks around the leader while maintaining connection.",
+          "Balance: Both partners must remain balanced.",
+          "Direction Changes: The giro often leads into other figures such as sacadas."
+        ],
+        "roles": {
+          "Leader": "Stays grounded and pivots to allow the follower to move around.",
+          "Follower": "Moves with smooth steps around the leader."
+        }
+      },
+      "video": "bnkO0slLSyw"
+    },
+    {
+      "term": "Sacada (Displacement)",
+      "description": {
+        "what_it_is": "A sacada occurs when one dancer steps into the space occupied by the other dancer's foot or leg, creating the illusion of displacement.",
+        "importance": "The sacada adds fluidity, direction changes, and momentum to the dance. It can be executed in many directions and is often combined with giros (turns) or ochos.",
+        "key_elements": [
+          "Contact Point: The leader uses their leg to make contact with the follower’s leg and creates a displacement.",
+          "Balance & Timing: The displacement must be smooth, with the follower maintaining balance to avoid falling off axis.",
+          "Integration: Sacadas are often integrated into other figures like turns and pivots, creating dynamic sequences."
+        ],
+        "roles": {
+          "Leader": "Guides the displacement by stepping into the space near the follower's foot or leg.",
+          "Follower": "Responds to the displacement, allowing the leader to guide their leg in a natural flow."
+        }
+      },
+      "video": [
+        {
+          "src": "zsiG6syustM",
+          "name": "Leaders displacing"
+        },
+        {
+          "src": "rSB6Uw31F30",
+          "name": "Followers displacing"
+        }
+      ]
+    },
+    {
+      "term": "Barrida (Sweeping)",
+      "description": {
+        "what_it_is": "A barrida is when one dancer uses their foot to sweep or guide their partner’s foot across the floor.",
+        "importance": "Barridas add fluidity and a sense of connection between the dancers, often used as transitions between figures or during pauses.",
+        "key_elements": [
+          "Contact: The sweeping dancer maintains gentle contact with their partner’s foot as they move it across the floor.",
+          "Softness: The sweep must be smooth and controlled, with both partners maintaining balance.",
+          "Integration: Barridas are often integrated into pauses or slow musical phrases to add fluidity."
+        ],
+        "roles": {
+          "Leader": "Initiates the sweep by guiding the follower’s foot with their own.",
+          "Follower": "Allows their foot to be guided in a relaxed manner, maintaining balance and control."
+        }
+      },
+      "video": "ZcnXRkxRJ3c"
+    },
+    {
+      "term": "Arrastre (Dragging)",
+      "description": {
+        "what_it_is": "The arrastre (drag) involves one dancer gently dragging their partner's foot along the floor, creating a smooth, grounded movement. Often performed by the leader, the arrastre adds fluidity to transitions and enhances the sense of connection between partners.",
+        "importance": "Arrastres highlight the connection and coordination between partners, creating a visual flow that enhances musical expression. They are used as both transitional and decorative elements.",
+        "key_elements": [
+          "Contact: The leader’s foot gently makes contact with the follower’s foot, moving it without breaking the connection.",
+          "Grounding: Both partners remain grounded to ensure smooth, controlled movement.",
+          "Timing: Often synchronized with slower beats or pauses, allowing the arrastre to flow naturally."
+        ],
+        "roles": {
+          "Leader": "Initiates the drag, guiding the follower’s foot along the floor.",
+          "Follower": "Allows the foot to be guided, keeping it relaxed and in sync with the leader’s motion."
+        }
+      },
+      "video": "ZcnXRkxRJ3c"
+    }
+  ]
+}

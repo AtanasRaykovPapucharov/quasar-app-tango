@@ -1,18 +1,16 @@
 <script setup>
 import { useQuasar } from "quasar";
-import { ref, watch, computed } from "vue";
+import { ref, watch } from "vue";
 import { useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
-import EssentialLink from "components/EssentialLink.vue";
-// import tangoTerms from "src/assets/terms/tango-terms.json";
-// import tangoTermsBg from "src/assets/terms/tango-terms-bg.json";
-import locationImg from "src/assets/images/location.png";
-import basicsList from "src/assets/terms/basics.json";
-import basicsListBg from "src/assets/terms/basics-bg.json";
-import advancedList from "src/assets/terms/advanced.json";
-import advancedListBg from "src/assets/terms/advanced-bg.json";
-import intermediateList from "src/assets/terms/intermediate.json";
-import intermediateListBg from "src/assets/terms/intermediate-bg.json";
+
+import EssentialLink from "src/components/EssentialLink.vue";
+import InfoCard from "src/components/InfoCard.vue";
+import TangoMenu from "src/menues/TangoMenu.vue";
+import MathMenu from "src/menues/MathMenu.vue";
+import ChessMenu from "src/menues/ChessMenu.vue";
+import WebMenu from "src/menues/WebMenu.vue";
+import GuitarMenu from "src/menues/GuitarMenu.vue";
 
 defineOptions({
   name: "MainLayout",
@@ -25,15 +23,7 @@ const leftDrawerOpen = ref(true);
 const infoOpened = ref(false);
 const isDark = ref($q.dark.isActive);
 const isBg = ref(false);
-const basicTerms = computed(() =>
-  !isBg.value ? basicsList.tango_terms : basicsListBg.tango_terms
-);
-const intermediateTerms = computed(() =>
-  !isBg.value ? intermediateList.tango_terms : intermediateListBg.tango_terms
-);
-const advancedTerms = computed(() =>
-  !isBg.value ? advancedList.tango_terms : advancedListBg.tango_terms
-);
+const menuOpened = ref(false);
 
 watch(isDark, () => {
   $q.dark.toggle();
@@ -72,6 +62,28 @@ function openInfo() {
         />
 
         <q-toolbar-title> Quasar Tango </q-toolbar-title>
+
+        <div v-if="!$q.screen.lt.sm" class="flex flex-center">
+          <EssentialLink root label="tango" :lang="locale" infotype="tango" />
+          <EssentialLink root label="guitar" :lang="locale" infotype="guitar" />
+          <EssentialLink root label="chess" :lang="locale" infotype="chess" />
+          <EssentialLink root label="math" :lang="locale" infotype="math" />
+          <EssentialLink root label="web" :lang="locale" infotype="web" />
+        </div>
+        <q-btn
+          v-else
+          flat
+          dense
+          round
+          icon="list"
+          @click="menuOpened = !menuOpened"
+        />
+        <q-separator
+          :class="!$q.screen.lt.sm ? 'q-mr-sm' : 'q-mx-sm'"
+          vertical
+          size="1px"
+          color="white"
+        />
         <q-btn round dense size="md" @click="isBg = !isBg">{{
           !isBg ? "BG" : "EN"
         }}</q-btn>
@@ -85,14 +97,16 @@ function openInfo() {
           @click="openInfo"
         />
         <q-toggle dense v-model="isDark" color="white" />
-        <!-- <iframe
-          src="https://play.argentinetangoradio.com"
-          style="width: 50px; height: 60px; margin-top: -10px"
-          scrolling="no"
-          frameborder="no"
-        /> -->
       </q-toolbar>
     </q-header>
+
+    <div v-if="$q.screen.lt.sm && menuOpened" class="q-mt-xl row mobile-menu">
+      <EssentialLink root label="tango" :lang="locale" infotype="tango" />
+      <EssentialLink root label="guitar" :lang="locale" infotype="guitar" />
+      <EssentialLink root label="chess" :lang="locale" infotype="chess" />
+      <EssentialLink root label="math" :lang="locale" typinfotypee="math" />
+      <EssentialLink root label="web" :lang="locale" infotype="web" />
+    </div>
 
     <q-drawer
       v-model="leftDrawerOpen"
@@ -100,95 +114,36 @@ function openInfo() {
       bordered
       :class="`q-pt-xl ${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
     >
-      <div style="width: 95%; position: fixed; top: 0px; z-index: 999">
-        <div
-          style="
-            font-size: 18px;
-            font-weight: bolder;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-          "
-          :class="`row ${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        >
-          <div
-            class="col shadow-box shadow-4"
-            :style="{
-              padding: $q.screen.lt.sm ? '2px 0 2px 14px' : '10px 0 12px 14px',
-            }"
-          >
-            <!-- <span style="font-size: 10px">{{
-              tangoTerms.tango_terms.length
-            }}</span> -->
-            <q-icon name="school" size="sm" class="" />
-            Argentine Tango
-            <q-btn
-              v-if="$q.screen.lt.sm"
-              flat
-              icon="close"
-              size="md"
-              @click="leftDrawerOpen = !leftDrawerOpen"
-              style="width: 20px; margin-left: 58px; margin-top: -2px"
-            />
-          </div>
-        </div>
-      </div>
-      <!-- <q-list dense style="margin-top: 2px">
-        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
-          Basics
-        </q-item-label>
-        <EssentialLink
-          v-for="link in terms.sort((a, b) => a.term.localeCompare(b.term))"
-          v-bind="link"
-          :lang="locale"
-          :key="link.term"
-          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        />
-      </q-list> -->
-      <q-list dense style="margin-top: 2px">
-        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
-          Basics
-        </q-item-label>
-        <EssentialLink
-          v-for="link in basicTerms.sort((a, b) =>
-            a.term.localeCompare(b.term)
-          )"
-          :key="link.term"
-          v-bind="link"
-          :lang="locale"
-          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        />
-      </q-list>
-
-      <q-list dense>
-        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
-          Intermediate
-        </q-item-label>
-
-        <EssentialLink
-          v-for="link in intermediateTerms.sort((a, b) =>
-            a.term.localeCompare(b.term)
-          )"
-          :key="link.term"
-          v-bind="link"
-          :lang="locale"
-          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        />
-      </q-list>
-
-      <q-list dense style="margin-top: 4px">
-        <q-item-label header overline :class="`${!$q.dark.isActive ? '' : ''}`">
-          Advanced
-        </q-item-label>
-
-        <EssentialLink
-          v-for="link in advancedTerms.sort((a, b) =>
-            a.term.localeCompare(b.term)
-          )"
-          :key="link.term"
-          :lang="locale"
-          v-bind="link"
-          :class="`${!$q.dark.isActive ? 'bg-white' : 'bg-black'}`"
-        />
-      </q-list>
+      <tango-menu
+        v-if="$router.currentRoute.value.path.includes('/tango')"
+        :is-bg="isBg"
+        :locale="locale"
+        @close="toggleLeftDrawer"
+      />
+      <chess-menu
+        v-if="$router.currentRoute.value.path.includes('/chess')"
+        :is-bg="isBg"
+        :locale="locale"
+        @close="toggleLeftDrawer"
+      />
+      <guitar-menu
+        v-if="$router.currentRoute.value.path.includes('/guitar')"
+        :is-bg="isBg"
+        :locale="locale"
+        @close="toggleLeftDrawer"
+      />
+      <web-menu
+        v-if="$router.currentRoute.value.path.includes('/web')"
+        :is-bg="isBg"
+        :locale="locale"
+        @close="toggleLeftDrawer"
+      />
+      <math-menu
+        v-if="$router.currentRoute.value.path.includes('/math')"
+        :is-bg="isBg"
+        :locale="locale"
+        @close="toggleLeftDrawer"
+      />
     </q-drawer>
 
     <q-page-container>
@@ -201,50 +156,7 @@ function openInfo() {
     transition-show="rotate"
     transition-hide="rotate"
   >
-    <q-card>
-      <q-card-section class="q-pt-none">
-        <q-item clickable tag="a" href="https://tangoinsofia.com/lessons.html">
-          <q-item-section>
-            <q-item-label>
-              <div class="q-mb-sm">
-                <strong class="q-ml-sm float-right" style="font-size: 12px"
-                  >Quasar Tango v1.0.3</strong
-                >
-              </div>
-            </q-item-label>
-          </q-item-section>
-        </q-item>
-        <hr style="margin: -10px 15px 0 15px" />
-        <q-item>
-          <q-item-section>
-            <q-item-label>
-              <div class="q-mb-sm">А Sofia tango fan project.</div>
-              <q-img
-                :src="locationImg"
-                spinner-color="white"
-                :style="{ width: '260px' }"
-              />
-            </q-item-label>
-          </q-item-section>
-        </q-item>
-        <q-item tag="a" href="https://tangoinsofia.com/lessons.html">
-          <q-item-section>
-            <q-item-label>
-              <div class="q-mb-sm">
-                Find a place to practice
-                <strong style="font-size: 14px">Tango in Sofia </strong>
-                <q-icon name="nightlife" size="xs" />
-              </div>
-            </q-item-label>
-          </q-item-section>
-        </q-item>
-      </q-card-section>
-
-      <!-- <q-card-actions align="right">
-        <q-btn flat label="Decline" color="primary" v-close-popup />
-        <q-btn flat label="Accept" color="primary" v-close-popup />
-      </q-card-actions> -->
-    </q-card>
+    <info-card />
   </q-dialog>
 </template>
 
@@ -263,5 +175,9 @@ function openInfo() {
 
 *::-webkit-scrollbar-track {
   background: rgb(238, 238, 238);
+}
+
+.mobile-menu {
+  max-height: 80px;
 }
 </style>

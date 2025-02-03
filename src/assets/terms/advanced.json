@@ -1,57 +1,6 @@
 {
   "tango_terms": [
     {
-      "term": "Cadena (Chain)",
-      "description": {
-        "what_it_is": "Cadena is a fast, circular sequence where both dancers move in a chain-like pattern, often involving pivots and quick steps.",
-        "importance": "It adds energy and complexity, showcasing the couple’s agility and connection.",
-        "key_elements": [
-          "Circular Motion: The dancers move in a fast-paced, rotating pattern.",
-          "Precision: Requires accurate footwork and timing to stay synchronized.",
-          "Dynamic Flow: Matches fast or dramatic musical passages."
-        ],
-        "roles": {
-          "Leader": "Controls the pace and ensures the follower remains in the circular path.",
-          "Follower": "Responds with agility and maintains balance."
-        }
-      },
-      "video": "zBuei502Ylc"
-    },
-    {
-      "term": "Soltada (Release)",
-      "description": {
-        "what_it_is": "Soltada refers to a momentary release of the embrace, allowing for individual movements before rejoining.",
-        "importance": "It adds dramatic flair and showcases individual expression within the dance.",
-        "key_elements": [
-          "Controlled Release: Both partners disengage briefly without losing the connection.",
-          "Timing: The release and rejoining are perfectly synchronized with the music.",
-          "Expression: Allows for individual creativity and flair."
-        ],
-        "roles": {
-          "Leader": "Initiates the release and signals the rejoining.",
-          "Follower": "Executes solo movements while maintaining awareness of the partner."
-        }
-      },
-      "video": "LNsU3Yx7b3I"
-    },
-    {
-      "term": "Carpa (Tent)",
-      "description": {
-        "what_it_is": "Carpa involves creating a tent-like shape in the embrace, where the follower leans forward or to the side while the leader provides support.",
-        "importance": "It’s a dramatic movement emphasizing connection and trust, often used during musical pauses or breaks.",
-        "key_elements": [
-          "Leaning Shape: The follower leans into the leader, forming a triangular \"tent\" shape.",
-          "Support & Balance: The leader provides a stable base for the follower''s lean.",
-          "Suspension: Matches slow, dramatic moments in the music."
-        ],
-        "roles": {
-          "Leader": "Offers support and guides the follower into and out of the lean.",
-          "Follower": "Maintains balance and alignment while leaning."
-        }
-      },
-      "video": "hGQhguO5PyY"
-    },
-    {
       "term": "Amague (Feint)",
       "description": {
         "what_it_is": "Amague means \"feint\" and refers to a deceptive or preparatory movement that hints at a step or direction but doesn’t fully commit to it. It can be executed by either partner to add flair or create suspense.",
@@ -110,23 +59,6 @@
           "name": "Leaders pivoting"
         }
       ]
-    },
-    {
-      "term": "Adorno (Embellishment)",
-      "description": {
-        "what_it_is": "Adornos are decorative movements, typically performed by the follower, to add personal style and musicality to the dance.",
-        "importance": "Adornos allow the follower to express their musicality and personality within the structure of the dance, adding elegance and individuality.",
-        "key_elements": [
-          "Subtlety: Adornos are often small, intricate movements that add flair without interrupting the flow of the dance.",
-          "Timing: They are usually performed during pauses or slower sections of the music.",
-          "Musicality: Adornos should reflect the mood and rhythm of the music, adding expression."
-        ],
-        "roles": {
-          "Leader": "Provides the space and opportunity for the follower to perform adornos.",
-          "Follower": "Executes adornos with control and grace, ensuring they don’t disrupt the connection or flow."
-        }
-      },
-      "video": "DefzgSKPm8w"
     },
     {
       "term": "Gancho (Hook)",

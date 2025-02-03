@@ -1,1 +1,138 @@
-{ "tango_terms": [] }
+{
+  "tango_terms": [
+    {
+      "term": "Amague (Финт)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Deception: ", "Musicality: ", "Subtlety: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "KDgxrDfCX_8"
+    },
+    {
+      "term": "Castigada (Наказание)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Trapping Motion: ", "Pause and Play: ", "Release: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "YR_Sauuqztc"
+    },
+    {
+      "term": "Planeo (Въртящо плъзгане)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": [
+          "Pivoting Point: ",
+          "Free Leg Sweep: ",
+          "Smooth Rotation: "
+        ],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": [
+        {
+          "src": "SvHVZTrH9BU",
+          "name": "Followers pivoting"
+        },
+        {
+          "src": "zZxst4b7qDk",
+          "name": "Leaders pivoting"
+        }
+      ]
+    },
+    {
+      "term": "Gancho (Кука)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Hooking Motion: ", "Close Proximity: ", "Balance: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "zB_3pDRI-FU"
+    },
+    {
+      "term": "Volcada (Наклонено движение извън оста)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Off-Axis Lean: ", "Support: ", "Flow: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "76-r6RiGufQ"
+    },
+    {
+      "term": "Colgada (Увисване)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Counterbalance: ", "Suspension: ", "Precision: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "0rWh4Z9mVHQ"
+    },
+    {
+      "term": "Enrosque (Винт)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Twist: ", "Grounding: ", "Coordination: "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "yrUx7vT_Iys"
+    },
+    {
+      "term": "Calesita (Въртележка; въртеливо движение с партньор, въртящ се наоколо)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": [
+          "Pivoting Point: ",
+          "Smoothness & Control: ",
+          "Suspension: "
+        ],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "OmgKDnA56Uo"
+    },
+    {
+      "term": "Molinete (Въртящо се колело)",
+      "description": {
+        "what_it_is": "",
+        "importance": "",
+        "key_elements": ["Circularity: ", "Step Pattern: ", "Connection:  "],
+        "roles": {
+          "Leader": "",
+          "Follower": ""
+        }
+      },
+      "video": "bnkO0slLSyw"
+    }
+  ]
+}
